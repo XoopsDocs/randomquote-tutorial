@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://api.gitbook.com/gitbook-docs.yaml
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+site:
+  title: XOOPS Random Quote Tutorial
+  structure:
+    - type: space
+      key: space-randomquote-tutorial
+      title: XOOPS Random Quote Tutorial
+      path: randomquote-tutorial
+      default: true
+      content:
+        directory: ./
